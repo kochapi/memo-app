@@ -71,7 +71,7 @@ def api_update_memo(id):
     # メモを更新
     update_memo(id, title, body)
 
-    # 更新後のメモを返す
+    # 更新後のメモを取得して返す
     updated_memo = get_memo(id)
     return jsonify(updated_memo)
 
